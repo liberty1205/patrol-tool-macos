@@ -1,3 +1,2 @@
-# Mac用の巡回ツール
-Mac用の巡回ツール
-
+# Patrol Tool Mac
+在庫チェックツール
