@@ -1,3 +1,3 @@
-# patrol-tool-macos
+# Mac用の巡回ツール
 Mac用の巡回ツール
 
